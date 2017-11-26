@@ -1,22 +1,18 @@
 Welcome to the Hyades wiki!
 
-1. [[Containers|Containers]]
-2. [[rkt|rkt]]
-3. [[Kubernetes|Kubernetes]]
-4. [[Flannel|Flannel]]
-5. [[Spike|Spike]]
-
-How Spike Works
-===============
-
-Spike is a load balancer based on Google's Maglev. For performance reasons, packets are randomly disperse packets to a set of Spike nodes (equal-cost multi-path routing), which then route the packets to containers over flannel. To ensure session coherency, Spike ensures that packets from the same client get routed to the same container.
-
-To achieve this, Spikes on different machines need to coordinate data on which container each client is assigned to. However, coordinating data is hard. Maglev solves this by hashing the client data deterministically (along with a lookup cache) and using this to determine how to assign clients to containers, so no communication between Spikes are required.
-
-This is however problematic because this set of containers can change (and by the very nature of Hyades, does so quite often). This is solved by using a hashing algorithm that preserves most of the client-container assignments.
-
-Security
-========
+1. [[Containers]]
+2. [[rkt]]
+3. [[Kubernetes]]
+4. [[Flannel]]
+5. [[The Key System]]
+6. [[Spire]]
+7. [[Spike]]
+8. [[Ceph]]
+9. [[Debian Packaging]]
+10. [[Building Homeworld]]
+11. [[Deploying Homeworld]]
+12. [[Things You Can Do With Homeworld Right Now]]
+13. [[Spike's Architecture]]
 
 TLS is used to authenticate connections. This means that everything must have their set of keys. A keyserver is used to manage key creation and distribution. This raises the question of how you could distribute keys without existing keys.
 
