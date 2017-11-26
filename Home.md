@@ -1,6 +1,7 @@
 Welcome to the Hyades wiki!
 
 1. [[Containers|Containers]]
+2. [[rkt|rkt]]
 
 How Spike Works
 ===============
