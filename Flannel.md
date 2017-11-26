@@ -1,3 +1,3 @@
-Ideally, we would like every container to have its own IP address, but each machine is given only one IP address. Flannel solves this by creating a virtual overlay network. Each container is provided a unique IP address within this network. Each container in this network can use this address to access other containers. This network is invisible outside the network.
+Ideally, we would like every container to have its own IP address, but each machine is given only one IP address. Flannel solves this by creating a virtual overlay network. It provides each node with a /24, and each container with a unique IP address within this subnet. Each container in this network can use this address to access other containers. This network is invisible outside the network.
 
 [insert more stuff about flannel here]
