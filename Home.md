@@ -4,6 +4,7 @@ Welcome to the Hyades wiki!
 2. [[rkt|rkt]]
 3. [[Kubernetes|Kubernetes]]
 4. [[Flannel|Flannel]]
+5. [[Spike|Spike]]
 
 How Spike Works
 ===============
