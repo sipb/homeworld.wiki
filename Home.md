@@ -9,8 +9,8 @@ Welcome to the Hyades wiki!
 7. [[Spike]]
 8. [[Ceph]]
 9. [[Debian Packaging]]
-10. [[Building Homeworld]]
-11. [[Deploying Homeworld]]
+10. [[Homeworld's Build Process]]
+11. [[Homeworld's Deployment Process]]
 12. [[Things You Can Do With Homeworld Right Now]]
 13. [[Spike's Architecture]]
 
