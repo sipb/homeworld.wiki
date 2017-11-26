@@ -2,7 +2,7 @@ Containers are stateless, but applications that run on Hyades often need to stor
 
 [insert stuff about why Ceph is good]
 
-However, Ceph is insecure as it distributes encryption keys in plaintext across the network. Since Hyades' thread model is an attacker with full access to the network, this is clearly untenable. To solve this, we use Wireguard to protect communication between Ceph nodes in a secure, TLS-encrypted VPN.
+However, Ceph is insecure as it distributes encryption keys in plaintext across the network. Since Hyades' thread model is an attacker with full access to the network, this is clearly untenable. To solve this, we use Wireguard to protect communication between Ceph nodes in a secure, TLS-protected VPN.
 
 Wireguard provides two modes of operation: having all nodes connect through a central server, or allowing them to communicate with each other directly. We choose the latter mode, since having a central server creates a single point of failure and creates a network bottleneck. With the latter mode, however, all nodes will need to be aware of changes to the network topology. This is important because we expect the topology to change it all the time as we add and remove nodes from the cluster. To solve this, we extend Wireguard in a separate project called Faraday.
 
