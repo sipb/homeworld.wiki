@@ -2,6 +2,8 @@ Welcome to the Hyades wiki!
 
 1. [[Containers|Containers]]
 2. [[rkt|rkt]]
+3. [[Kubernetes|Kubernetes]]
+4. [[Flannel|Flannel]]
 
 How Spike Works
 ===============
