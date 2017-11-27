@@ -7,7 +7,7 @@ Welcome to the Hyades wiki!
 5. [[The Key System]]
 6. [[Spire]]
 7. [[Spike]]
-8. [[Ceph]]
+8. [[Ceph and Faraday]]
 9. [[Debian Packaging]]
 10. [[Homeworld's Build Process]]
 11. [[Homeworld's Deployment Process]]
