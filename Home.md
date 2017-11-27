@@ -2,7 +2,7 @@ Welcome to the Hyades wiki!
 
 1. [[Containers]]
 2. [[rkt]]
-3. [[Kubernetes]]
+3. [[Kubernetes and etcd]]
 4. [[Flannel]]
 5. [[The Key System]]
 6. [[Spire]]
