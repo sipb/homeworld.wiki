@@ -1,4 +1,4 @@
-In the beginning, there was [XVM](https://xvm.mit.edu). XVM provides free computational resources to MIT affiliates through the use of virtual machines. However, there are a number of problems with virtual machines:
+In the beginning, there was [XVM](http://xvm.mit.edu). XVM provides free computational resources to MIT affiliates through the use of virtual machines. However, there are a number of problems with virtual machines:
 
 * They take up a fixed amount of resources, and it takes a lot of time to create and boot up new virtual machines. This means that services that run on virtual machines are not easily scalable.
 * Each virtual machine has a large amount of overhead: it's wasteful to spin up an entire XVM just to run a Zephyr client.
