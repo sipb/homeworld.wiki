@@ -4,7 +4,7 @@ Welcome to the Hyades wiki!
 2. [[rkt]]
 3. [[Kubernetes and etcd]]
 4. [[Flannel]]
-5. [[The Key System]]
+5. [[The Keysystem]]
 6. [[Spire]]
 7. [[Spike]]
 8. [[Ceph and Faraday]]
