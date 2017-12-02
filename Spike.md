@@ -14,7 +14,7 @@ There is, however, a problem with this approach. Simply mapping the hash to the 
 Configuration
 =============
 
-Configuration changes, such as the backends associated with each backend pool, are propagated to all the Spike nodes from the supervisor node via the RPC protocol.
+Configuration changes, such as the backends associated with each backend pool, are propagated to all the Spike nodes from the supervisor node as YAML files over an as yet non-existent protocol.
 
 Kernel Bypass
 =============
