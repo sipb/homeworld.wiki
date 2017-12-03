@@ -29,7 +29,7 @@ When a new node is admitted, the following steps take place:
   * The administrator types in the new node's IP address and the admission token obtained earlier.
   * The new node finishes installing, and then begins the admission process.
   * The new node connects to the keyserver (knowing its public key), and transmits its admission token.
-  * The keyserver verifies the new token and grants a certificate-granting certificate to the new node.
+  * The keyserver verifies the new token and grants a certificate-granting certificate to the new node. (A certificate-granting certificate is a certificate that verifies the node's identity to the keysystem later, so that it can request and renew additional certificates from the keysystem in the future.)
   * The new node then uses the certificate-granting certificate to request each of the other certificates that it needs from the keyserver.
 
 The keysystem also has a few extra responsibilties around distributing configuration files to nodes during the admission process.
