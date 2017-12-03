@@ -1,5 +1,7 @@
 Welcome to the Hyades wiki!
 
+For an overview, read the documents in the /design/ directory in the code repository.
+
 1. [[Containers]]
 2. [[rkt]]
 3. [[Kubernetes and etcd]]
