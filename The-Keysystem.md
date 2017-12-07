@@ -40,4 +40,4 @@ Unlike many of the components we use, the keysystem is designed expressly for Ho
 
 # Additional Information
 
-You can refer to the (slightly outdated) [keysystem design document](https://x-team.com/blog/introduction-kubernetes-architecture/).
+You can refer to the (slightly outdated) [keysystem design document](https://github.com/sipb/homeworld/blob/master/design/key-infrastructure.md).
