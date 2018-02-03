@@ -18,6 +18,15 @@ Now, we need to build a set of Debian packages. They are:
 - **rkt**: the container manager used by homeworld.
 - **services**: the actual scripts and systemd units for running services directly on cluster nodes.
 
-build-all.sh calls build-package.sh for each package, which sets up the build environment with functions from common/package-build-helpers.sh, then calls sbuild through build(), also from common/package-build-helpers.sh. Most of the time, a build procedure is provided in inner-build.sh, which sbuild runs as instructed in debian/rules.
+`build-all.sh` calls `build-package.sh` for each package, which sets up the build environment with functions from `common/package-build-helpers.sh`, then calls `sbuild` through build(), also from common/package-build-helpers.sh. 
+
+For that we must install and configure `sbuild`.
+```
+$ sudo apt-get install sbuild gnupg. #Install sbuild and GPG
+$ sudo sbuild-createchroot --include=eatmydata,ccache,gnupg stretch /srv/chroot/stretch http://deb.debian.org/debian # Create the debian stretch chroot.
+$ sudo sbuild-adduser $LOGNAME  #Add user to schroot
+```
+
+Most of the time, a build procedure is provided in inner-build.sh, which sbuild runs as instructed in debian/rules.
 
 [insert the rest of the build procedure here]
