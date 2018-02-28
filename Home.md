@@ -16,4 +16,4 @@ For an overview, read the documents in the /design/ directory in the code reposi
 12. [[Things You Can Do With Homeworld Right Now]]
 13. [[Spike's Architecture]]
 14. [Kerberos /root instances](https://sipb.mit.edu/doc/root-instance/) (external link)
-15. [[Why Hyades]]
+15. [[Why Hyades?]]
