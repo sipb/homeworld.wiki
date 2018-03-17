@@ -13,3 +13,5 @@ Motivations:
   - Enable students to run large compute jobs without needing to purchase expensive hardware.
   - Give researchers free resources to minimize the overhead of setting up their own infrastructure.
   - Help MIT avoid vendor lock-in with existing cloud services for our regular operations.
+
+# Why Hyades, and not just plain Kubernetes?
